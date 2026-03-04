@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>New Tab — Flow</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Top chrome bar ── -->
+  <header id="chrome-bar">
+    <button id="back-btn" class="chrome-btn" title="Back">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12.5 5L7.5 10l5 5"/>
+      </svg>
+    </button>
+    <div id="addr-wrap">
+      <input id="addr-bar" type="url" placeholder="Search or enter web address"
+             spellcheck="false" autocomplete="off" />
+    </div>
+    <button id="tabs-btn" class="chrome-btn" title="Tabs">
+      <span id="tab-count">1</span>
+    </button>
+  </header>
+
+  <!-- ── Home content ── -->
+  <main id="home">
+    <div id="wordmark">Flow</div>
+
+    <div id="search-wrap">
+      <input id="search-bar" type="search" placeholder="Search the web…"
+             spellcheck="false" autocomplete="off" />
+    </div>
+
+    <div id="quick-links">
+      <a class="quick-link" href="https://google.com">
+        <div class="ql-icon" style="background:#fff;">
+          <img src="https://www.google.com/favicon.ico" alt="" />
+        </div>
+        <span>Google</span>
+      </a>
+      <a class="quick-link" href="https://youtube.com">
+        <div class="ql-icon" style="background:#ff0000;">
+          <img src="https://www.youtube.com/favicon.ico" alt="" />
+        </div>
+        <span>YouTube</span>
+      </a>
+      <a class="quick-link" href="https://github.com">
+        <div class="ql-icon" style="background:#24292f;">
+          <img src="https://github.com/favicon.ico" alt="" />
+        </div>
+        <span>GitHub</span>
+      </a>
+      <a class="quick-link" href="https://reddit.com">
+        <div class="ql-icon" style="background:#ff4500;">
+          <img src="https://www.reddit.com/favicon.ico" alt="" />
+        </div>
+        <span>Reddit</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- ── Tab sheet (hidden by default) ── -->
+  <div id="tab-sheet" class="sheet hidden">
+    <div class="sheet-handle"></div>
+    <div class="sheet-title">Tabs</div>
+    <div id="tab-list"></div>
+    <button id="new-tab-btn">+ New Tab</button>
+  </div>
+  <div id="sheet-overlay" class="hidden"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tauri --version)",
+      "Bash(npx tauri --version)",
+      "Bash(unzip -l app-universal-debug.apk)"
+    ]
+  }
+}
