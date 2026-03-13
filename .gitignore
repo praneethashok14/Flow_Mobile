@@ -12,3 +12,5 @@ src-tauri/gen/android/.gradle/
 # IDE
 .idea/
 *.iml
+
+.claude
